@@ -1,0 +1,88 @@
+{
+  "brand": {
+    "name": "Ngọc Rồng Hoa Sen",
+    "shortName": "NRO Hoa Sen",
+    "tagline": "Khám phá vũ trụ Ngọc Rồng Hoa Sen",
+    "description": "Cổng thông tin, tin tức, Giftcode, bảng xếp hạng, nạp Coin và tải game Ngọc Rồng Hoa Sen cho Android, PC, iPhone, Java.",
+    "footerDesc": "Ngọc Rồng Hoa Sen — cùng bạn khám phá thế giới Ngọc Rồng Online đầy kịch tính và gắn kết.",
+    "footerQuote": "Chúc bạn có những giờ phút vui vẻ trong vũ trụ Ngọc Rồng Hoa Sen.",
+    "copyright": "© 2026 Ngọc Rồng Hoa Sen",
+    "welcomeBanner": "📢 Chào mừng các cư dân đến với máy chủ Ngọc Rồng Hoa Sen 📢",
+    "ageNotice": "Dành cho người chơi trên 12 tuổi. Chơi quá 180 phút mỗi ngày có thể ảnh hưởng sức khỏe.",
+    "themeColor": "#961b26",
+    "logo": "/public/images/nro-hoasen.png",
+    "favicon": "/public/images/icons/favicon-32x32.png",
+    "heroImage": "/public/images/banner-hoasen.jpg"
+  },
+  "hero": {
+    "eyebrow": "Chào mừng chiến binh",
+    "titleLine1": "Hành trình mới",
+    "titleHighlight": "bắt đầu tại đây",
+    "subtitle": "Gia nhập vũ trụ Ngọc Rồng Hoa Sen, gặp gỡ bạn bè, săn Boss huyền thoại và viết nên hành trình của riêng mình.",
+    "note": "Chơi vui, an toàn và bảo vệ thông tin tài khoản của bạn."
+  },
+  "links": {
+    "zalo": "https://zalo.me/g/nmighv153",
+    "androidDownload": "#",
+    "windowsDownload": "#",
+    "javaDownload": "#",
+    "iphoneDownload": "#",
+    "testflightDownload": "#"
+  },
+  "downloads": [
+    {
+      "id": "android",
+      "name": "Android (.apk)",
+      "icon": "bi-android2",
+      "version": "267",
+      "size": "42 MB",
+      "updatedAt": "Cập nhật mới nhất",
+      "fileName": "NRO_HoaSen_Android.apk",
+      "url": "#",
+      "requirements": "Android 7.0 trở lên, RAM 2GB+",
+      "notes": "Phiên bản APK chính thức tối ưu mượt mà cho điện thoại Android."
+    },
+    {
+      "id": "windows",
+      "name": "Máy tính (.exe)",
+      "icon": "bi-windows",
+      "version": "267",
+      "size": "58 MB",
+      "updatedAt": "Cập nhật mới nhất",
+      "fileName": "NRO_HoaSen_PC.zip",
+      "url": "#",
+      "requirements": "Windows 10/11 (64-bit), .NET Framework 4.8+",
+      "notes": "Bản cài đặt dành cho máy tính PC, hỗ trợ đa cửa sổ và phím tắt tiện lợi."
+    },
+    {
+      "id": "java",
+      "name": "Java (.jar)",
+      "icon": "bi-phone",
+      "version": "267",
+      "size": "3.8 MB",
+      "updatedAt": "Cập nhật mới nhất",
+      "fileName": "NRO_HoaSen.jar",
+      "url": "#",
+      "requirements": "J2ME Loader (Android) hoặc MicroEmulator (PC)",
+      "notes": "Phiên bản J2ME siêu nhẹ cho điện thoại cấu hình thấp và giả lập Java."
+    },
+    {
+      "id": "iphone",
+      "name": "iPhone (.ipa)",
+      "icon": "bi-apple",
+      "version": "267",
+      "size": "46 MB",
+      "updatedAt": "Cập nhật mới nhất",
+      "fileName": "NRO_HoaSen_iOS.ipa",
+      "url": "#",
+      "requirements": "iOS 14.0+ (Cài qua chứng chỉ hoặc TestFlight)",
+      "notes": "Cài đặt qua chứng chỉ iOS hoặc TestFlight (xem hướng dẫn chi tiết ở trang iPhone)."
+    }
+  ],
+  "chatbot": {
+    "title": "Trợ lý NRO Hoa Sen",
+    "subtitle": "Hỏi đáp nhanh về game",
+    "invite": "Bạn cần mình hỗ trợ gì không?",
+    "greeting": "Chào bạn! Mình là trợ lý của Ngọc Rồng Hoa Sen. Bạn cần hỏi gì về Giftcode, săn đệ tử, nạp Coin hay tải game cứ nhắn cho mình nhé."
+  }
+}

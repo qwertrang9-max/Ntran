@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <title>Đang chuyển hướng...</title>
+  <script>
+    (function () {
+      var parts = location.pathname.split('/').filter(Boolean);
+      var base = parts.length > 0 ? '/' + parts[0] : '';
+      var route = '/' + parts.slice(1).join('/');
+      location.replace(location.origin + base + '/#' + route + location.search);
+    })();
+  </script>
+</head>
+<body></body>
+</html>

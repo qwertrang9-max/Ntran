@@ -1,0 +1,74 @@
+[
+  {
+    "code": "hotro",
+    "author": "Admin",
+    "authorAvatar": "/public/images/avatar/6101.gif",
+    "timeAgo": "Đang phát hành",
+    "requireActive": false,
+    "items": [
+      { "name": "Danh hiệu Thiếu Nhi", "qty": "x1", "icon": "/public/images/x4/11880.png" },
+      { "name": "Lục Long (Chỉ số)", "qty": "x1", "icon": "/public/images/x4/6983.png" }
+    ]
+  },
+  {
+    "code": "kichhoat",
+    "author": "Admin",
+    "authorAvatar": "/public/images/avatar/6101.gif",
+    "timeAgo": "Thành viên",
+    "requireActive": true,
+    "items": [
+      { "name": "Đuôi khỉ", "qty": "x20", "icon": "/public/images/x4/2754.png" },
+      { "name": "Kẹo một mắt", "qty": "x20", "icon": "/public/images/x4/2755.png" }
+    ]
+  },
+  {
+    "code": "ngocrong",
+    "author": "Admin",
+    "authorAvatar": "/public/images/avatar/6101.gif",
+    "timeAgo": "Thành viên",
+    "requireActive": true,
+    "items": [
+      { "name": "Ngọc Rồng 3 sao", "qty": "x20", "icon": "/public/images/x4/421.png" },
+      { "name": "Ngọc Rồng 6 sao", "qty": "x20", "icon": "/public/images/x4/424.png" },
+      { "name": "Ngọc Rồng 7 sao", "qty": "x20", "icon": "/public/images/x4/425.png" }
+    ]
+  },
+  {
+    "code": "vongquay",
+    "author": "Admin",
+    "authorAvatar": "/public/images/avatar/6101.gif",
+    "timeAgo": "Sự kiện",
+    "requireActive": false,
+    "items": [
+      { "name": "Xu Vòng Quay", "qty": "x10", "icon": "/public/images/logo/vongquay.png" }
+    ]
+  },
+  {
+    "code": "tanthu",
+    "author": "Admin",
+    "authorAvatar": "/public/images/avatar/6101.gif",
+    "timeAgo": "Tân thủ",
+    "requireActive": false,
+    "items": [
+      { "name": "Cuồng nộ", "qty": "x99", "icon": "/public/images/x4/2754.png" },
+      { "name": "Bổ huyết", "qty": "x99", "icon": "/public/images/x4/2755.png" },
+      { "name": "Bổ khí", "qty": "x99", "icon": "/public/images/x4/2756.png" },
+      { "name": "Ẩn danh", "qty": "x99", "icon": "/public/images/x4/2760.png" },
+      { "name": "Giáp Xên bọ hung", "qty": "x99", "icon": "/public/images/x4/2757.png" },
+      { "name": "Hộp quà Tân thủ", "qty": "x1", "icon": "/public/images/x4/6983.png" }
+    ]
+  },
+  {
+    "code": "bongtai",
+    "author": "Admin",
+    "authorAvatar": "/public/images/avatar/6101.gif",
+    "timeAgo": "Nâng cấp",
+    "requireActive": false,
+    "items": [
+      { "name": "Mảnh vỡ bông tai cấp 2", "qty": "x999", "icon": "/public/images/x4/8618.png" },
+      { "name": "Mảnh vỡ bông tai cấp 3", "qty": "x999", "icon": "/public/images/x4/15613.png" },
+      { "name": "Mảnh hồn bông tai", "qty": "x1,999", "icon": "/public/images/x4/8619.png" },
+      { "name": "Đá xanh lam", "qty": "x199", "icon": "/public/images/x4/8620.png" }
+    ]
+  }
+]

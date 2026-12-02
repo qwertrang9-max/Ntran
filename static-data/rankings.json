@@ -1,0 +1,163 @@
+[
+  {
+    "id": "ranking-power",
+    "title": "TOP SỨC MẠNH",
+    "note": "Ưu tiên: Cấp chuyển sinh > Sức mạnh > Cấp đệ tử > Sức mạnh đệ tử.",
+    "scoreLabel": "Sức mạnh",
+    "scoreShort": "SM",
+    "rewardTiers": {
+      "1": {
+        "cols": 3,
+        "rewards": [
+          { "name": "Thỏi vàng", "qty": "x6,000", "icon": "/public/images/x4/4028.png" },
+          { "name": "Hộp pháp sư", "qty": "x1,000", "icon": "/public/images/x4/20602.png" },
+          { "name": "Sổ sưu tầm", "qty": "x5,000", "icon": "/public/images/x4/6983.png" },
+          { "name": "Ác linh nhí 60%", "qty": "x1", "icon": "/public/images/x4/11880.png" },
+          { "name": "Ngọc rồng siêu cấp", "qty": "x50", "icon": "/public/images/x4/419.png" }
+        ]
+      },
+      "2": {
+        "cols": 3,
+        "rewards": [
+          { "name": "Thỏi vàng", "qty": "x4,000", "icon": "/public/images/x4/4028.png" },
+          { "name": "Hộp pháp sư", "qty": "x500", "icon": "/public/images/x4/20602.png" },
+          { "name": "Sổ sưu tầm", "qty": "x4,000", "icon": "/public/images/x4/6983.png" },
+          { "name": "Ác linh nhí 60%", "qty": "x1", "icon": "/public/images/x4/11880.png" },
+          { "name": "Ngọc rồng siêu cấp", "qty": "x20", "icon": "/public/images/x4/419.png" }
+        ]
+      },
+      "3": {
+        "cols": 3,
+        "rewards": [
+          { "name": "Thỏi vàng", "qty": "x2,000", "icon": "/public/images/x4/4028.png" },
+          { "name": "Hộp pháp sư", "qty": "x300", "icon": "/public/images/x4/20602.png" },
+          { "name": "Sổ sưu tầm", "qty": "x3,000", "icon": "/public/images/x4/6983.png" },
+          { "name": "Ác linh nhí 60%", "qty": "x1", "icon": "/public/images/x4/11880.png" },
+          { "name": "Ngọc rồng siêu cấp", "qty": "x10", "icon": "/public/images/x4/419.png" }
+        ]
+      },
+      "default": {
+        "cols": 2,
+        "rewards": [
+          { "name": "Thỏi vàng", "qty": "x1,000", "icon": "/public/images/x4/4028.png" },
+          { "name": "Ngọc rồng siêu cấp", "qty": "x10", "icon": "/public/images/x4/419.png" }
+        ]
+      }
+    },
+    "fallbackEntries": [
+      { "rank": 1, "avatar": "/public/images/avatar/traidat.png", "name": "hoasen1", "score": "406,058,543,145" },
+      { "rank": 2, "avatar": "/public/images/avatar/xayda.png", "name": "songoku99", "score": "325,400,120,000" },
+      { "rank": 3, "avatar": "/public/images/avatar/namec.png", "name": "pocolo88", "score": "284,910,500,000" },
+      { "rank": 4, "avatar": "/public/images/avatar/traidat.png", "name": "kamejoko", "score": "215,300,000,000" },
+      { "rank": 5, "avatar": "/public/images/avatar/xayda.png", "name": "vegetassj", "score": "189,450,000,000" }
+    ]
+  },
+  {
+    "id": "ranking-task",
+    "title": "TOP NHIỆM VỤ",
+    "note": "Thứ hạng tính theo tiến độ nhiệm vụ chính tuyến nhân vật đạt được.",
+    "scoreLabel": "Nhiệm vụ",
+    "scoreShort": "NV",
+    "rewardTiers": {
+      "1": {
+        "cols": 3,
+        "rewards": [
+          { "name": "Thỏi vàng", "qty": "x6,000", "icon": "/public/images/x4/4028.png" },
+          { "name": "Hộp pháp sư", "qty": "x1,000", "icon": "/public/images/x4/20602.png" },
+          { "name": "Sổ sưu tầm", "qty": "x5,000", "icon": "/public/images/x4/6983.png" },
+          { "name": "Huyết Long 30%", "qty": "x1", "icon": "/public/images/x4/16897.png" },
+          { "name": "Ngọc rồng siêu cấp", "qty": "x50", "icon": "/public/images/x4/419.png" }
+        ]
+      },
+      "2": {
+        "cols": 3,
+        "rewards": [
+          { "name": "Thỏi vàng", "qty": "x4,000", "icon": "/public/images/x4/4028.png" },
+          { "name": "Hộp pháp sư", "qty": "x500", "icon": "/public/images/x4/20602.png" },
+          { "name": "Sổ sưu tầm", "qty": "x4,000", "icon": "/public/images/x4/6983.png" },
+          { "name": "Huyết Long 30%", "qty": "x1", "icon": "/public/images/x4/16897.png" },
+          { "name": "Ngọc rồng siêu cấp", "qty": "x20", "icon": "/public/images/x4/419.png" }
+        ]
+      },
+      "3": {
+        "cols": 3,
+        "rewards": [
+          { "name": "Thỏi vàng", "qty": "x2,000", "icon": "/public/images/x4/4028.png" },
+          { "name": "Hộp pháp sư", "qty": "x300", "icon": "/public/images/x4/20602.png" },
+          { "name": "Sổ sưu tầm", "qty": "x3,000", "icon": "/public/images/x4/6983.png" },
+          { "name": "Huyết Long 30%", "qty": "x1", "icon": "/public/images/x4/16897.png" },
+          { "name": "Ngọc rồng siêu cấp", "qty": "x10", "icon": "/public/images/x4/419.png" }
+        ]
+      },
+      "default": {
+        "cols": 2,
+        "rewards": [
+          { "name": "Thỏi vàng", "qty": "x1,000", "icon": "/public/images/x4/4028.png" },
+          { "name": "Ngọc rồng siêu cấp", "qty": "x10", "icon": "/public/images/x4/419.png" }
+        ]
+      }
+    },
+    "fallbackEntries": [
+      { "rank": 1, "avatar": "/public/images/avatar/namec.png", "name": "hoasen1", "score": "NV 32 [4, 0]" },
+      { "rank": 2, "avatar": "/public/images/avatar/traidat.png", "name": "chienbinh", "score": "NV 31 [2, 15]" },
+      { "rank": 3, "avatar": "/public/images/avatar/xayda.png", "name": "brolypro", "score": "NV 30 [1, 8]" },
+      { "rank": 4, "avatar": "/public/images/avatar/traidat.png", "name": "trumcay", "score": "NV 29 [3, 5]" },
+      { "rank": 5, "avatar": "/public/images/avatar/namec.png", "name": "dende99", "score": "NV 28 [0, 12]" }
+    ]
+  },
+  {
+    "id": "ranking-topup",
+    "title": "TOP NẠP COIN",
+    "note": "Bảng xếp hạng tổng tích lũy nạp ủng hộ máy chủ Ngọc Rồng Hoa Sen.",
+    "scoreLabel": "Tổng nạp",
+    "scoreShort": "Nạp",
+    "rewardTiers": {
+      "1": {
+        "cols": 3,
+        "rewards": [
+          { "name": "Thỏi vàng", "qty": "x20,000", "icon": "/public/images/x4/4028.png" },
+          { "name": "Hộp pháp sư", "qty": "x5,000", "icon": "/public/images/x4/20602.png" },
+          { "name": "Sổ sưu tầm", "qty": "x10,000", "icon": "/public/images/x4/6983.png" },
+          { "name": "Pet Gà Chín Cựa 70%", "qty": "x1", "icon": "/public/images/x4/16897.png" },
+          { "name": "Cánh Thiên Thần 80%", "qty": "x1", "icon": "/public/images/x4/11880.png" },
+          { "name": "Ngọc rồng siêu cấp", "qty": "x100", "icon": "/public/images/x4/419.png" }
+        ]
+      },
+      "2": {
+        "cols": 3,
+        "rewards": [
+          { "name": "Thỏi vàng", "qty": "x10,000", "icon": "/public/images/x4/4028.png" },
+          { "name": "Hộp pháp sư", "qty": "x3,000", "icon": "/public/images/x4/20602.png" },
+          { "name": "Sổ sưu tầm", "qty": "x7,000", "icon": "/public/images/x4/6983.png" },
+          { "name": "Pet Ngựa Chín Hồng Mao", "qty": "x1", "icon": "/public/images/x4/16897.png" },
+          { "name": "Cánh Thiên Thần 80%", "qty": "x1", "icon": "/public/images/x4/11880.png" },
+          { "name": "Ngọc rồng siêu cấp", "qty": "x50", "icon": "/public/images/x4/419.png" }
+        ]
+      },
+      "3": {
+        "cols": 3,
+        "rewards": [
+          { "name": "Thỏi vàng", "qty": "x7,000", "icon": "/public/images/x4/4028.png" },
+          { "name": "Hộp pháp sư", "qty": "x2,000", "icon": "/public/images/x4/20602.png" },
+          { "name": "Sổ sưu tầm", "qty": "x5,000", "icon": "/public/images/x4/6983.png" },
+          { "name": "Pet Ngựa Chín Hồng Mao", "qty": "x1", "icon": "/public/images/x4/16897.png" },
+          { "name": "Ngọc rồng siêu cấp", "qty": "x50", "icon": "/public/images/x4/419.png" }
+        ]
+      },
+      "default": {
+        "cols": 2,
+        "rewards": [
+          { "name": "Thỏi vàng", "qty": "x7,000", "icon": "/public/images/x4/4028.png" },
+          { "name": "Voi Chín Ngà 50%", "qty": "x1", "icon": "/public/images/x4/16897.png" },
+          { "name": "Hộp pháp sư", "qty": "x1,000", "icon": "/public/images/x4/20602.png" },
+          { "name": "Ngọc rồng siêu cấp", "qty": "x50", "icon": "/public/images/x4/419.png" }
+        ]
+      }
+    },
+    "fallbackEntries": [
+      { "rank": 1, "avatar": "/public/images/avatar/traidat.png", "name": "daigiahs", "score": "15,500,000 đ" },
+      { "rank": 2, "avatar": "/public/images/avatar/xayda.png", "name": "hoasen88", "score": "9,200,000 đ" },
+      { "rank": 3, "avatar": "/public/images/avatar/namec.png", "name": "vippro1", "score": "6,400,000 đ" }
+    ]
+  }
+]

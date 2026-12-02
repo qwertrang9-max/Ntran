@@ -1,0 +1,221 @@
+/* Khung chơi mini-game HTML5 Canvas Ngọc Rồng Hoa Sen */
+.game-page {
+    width: 100%;
+    max-width: 1048px;
+    margin: 18px auto 30px;
+    padding: 0 12px;
+    box-sizing: border-box;
+}
+
+.game-card {
+    position: relative;
+    width: 100%;
+    overflow: hidden;
+    background: #140507;
+    border: 3px solid #c4362c;
+    border-radius: 12px;
+    box-shadow: 0 8px 24px rgba(92, 14, 24, .28);
+}
+
+#unity-container {
+    position: relative;
+    width: 100%;
+    max-width: 1024px;
+    margin: 0 auto;
+    background: #140507;
+    line-height: 0;
+}
+
+#unity-canvas {
+    display: block;
+    width: 100%;
+    height: auto;
+    min-height: 220px;
+    margin: 0 auto;
+    background: #140507;
+    outline: none;
+    touch-action: none;
+}
+
+#unity-loading-bar {
+    position: absolute;
+    z-index: 3;
+    top: 50%;
+    left: 50%;
+    width: min(86%, 420px);
+    transform: translate(-50%, -50%);
+    padding: 18px 20px;
+    box-sizing: border-box;
+    color: #fff;
+    text-align: center;
+    line-height: 1.4;
+    background: rgba(45, 7, 11, .92);
+    border: 1px solid rgba(255, 210, 125, .7);
+    border-radius: 12px;
+    box-shadow: 0 6px 24px rgba(0, 0, 0, .45);
+}
+
+#unity-logo {
+    width: 76px;
+    height: 76px;
+    margin: 0 auto 10px;
+    background: url('../../images/nro-hoasen.png') center / contain no-repeat;
+}
+
+#unity-loading-bar p {
+    margin: 0 0 12px;
+    color: #fff4df;
+    font-size: clamp(14px, 2.4vw, 18px);
+}
+
+#unity-progress-bar-empty {
+    width: 100%;
+    height: 9px;
+    overflow: hidden;
+    background: #401015;
+    border-radius: 99px;
+}
+
+#unity-progress-bar-full {
+    width: 0;
+    height: 100%;
+    background: linear-gradient(90deg, #d93829, #ffd166);
+    border-radius: inherit;
+    transition: width .12s linear;
+}
+
+#unity-footer {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    min-height: 46px;
+    padding: 7px 10px;
+    box-sizing: border-box;
+    color: #fff3de;
+    background: linear-gradient(115deg, #5c0e18, #8f1924);
+    line-height: 1.2;
+}
+
+#unity-webgl-logo {
+    width: 28px;
+    height: 28px;
+    flex: 0 0 28px;
+    border-radius: 6px;
+    background: url('../../images/icons/favicon-32x32.png') center / contain no-repeat;
+}
+
+#unity-build-title {
+    flex: 1;
+    font-size: 15px;
+    font-weight: 700;
+}
+
+#unity-fullscreen-button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 32px;
+    padding: 6px 12px;
+    color: #461215;
+    font-size: 14px;
+    font-weight: 700;
+    line-height: 1;
+    cursor: pointer;
+    user-select: none;
+    background: linear-gradient(135deg, #ffe08a, #ffb338);
+    border: 1px solid #ffe9a8;
+    border-radius: 7px;
+}
+
+#mobile-keyboard-footer-button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 32px;
+    padding: 6px 9px;
+    color: #fff;
+    font-size: 18px;
+    line-height: 1;
+    cursor: pointer;
+    background: rgba(255, 255, 255, .15);
+    border: 1px solid rgba(255, 218, 130, .55);
+    border-radius: 7px;
+}
+
+.game-note {
+    margin: 10px 0 0;
+    color: #6b4347;
+    text-align: center;
+    line-height: 1.4;
+}
+
+.vpad-bar[hidden] {
+    display: none;
+}
+
+.vpad-bar {
+    position: absolute;
+    left: 12px;
+    right: 12px;
+    bottom: 58px;
+    z-index: 5;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    pointer-events: none;
+}
+
+.vpad-group {
+    display: flex;
+    gap: 8px;
+    pointer-events: auto;
+}
+
+.vpad-btn {
+    min-width: 46px;
+    height: 44px;
+    padding: 0 12px;
+    border: 1px solid rgba(255, 214, 130, .75);
+    border-radius: 10px;
+    background: rgba(92, 14, 24, .85);
+    color: #fff;
+    font-weight: 700;
+    cursor: pointer;
+    user-select: none;
+    touch-action: manipulation;
+}
+
+.vpad-btn:active {
+    background: rgba(184, 37, 48, .95);
+    transform: scale(.96);
+}
+
+#mobile-keyboard-button {
+    display: none;
+}
+
+#unity-container:fullscreen,
+#unity-container:-webkit-full-screen {
+    width: 100vw;
+    max-width: none;
+    height: 100vh;
+    margin: 0;
+    border: 0;
+    border-radius: 0;
+    background: #000;
+    display: block;
+}
+
+#unity-container:fullscreen #unity-canvas,
+#unity-container:-webkit-full-screen #unity-canvas {
+    width: 100vw !important;
+    height: 100vh !important;
+    max-height: none;
+    max-width: none;
+    object-fit: fill;
+}
+
+#unity-container:fullscreen #unity-footer,
+#unity-container:-webkit-full-screen #unity-footer {
+    display: none !important;
+}
